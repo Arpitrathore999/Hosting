@@ -54,7 +54,7 @@ def keep_alive():
 
 # --- Configuration ---
 # IMPORTANT: keep secrets in Railway Variables, never in source code.
-TOKEN = os.environ.get("BOT_TOKEN", "8646291146:AAFss5v5CqHh0Ogw7ntDS9zTNHgtG5i48LE").strip()
+TOKEN = os.environ.get("BOT_TOKEN", "8736123853:AAGhUyvY2zT6_nQ9HR0H1ZjBqu2ZLNsby4Q").strip()
 if not TOKEN:
     raise RuntimeError("BOT_TOKEN is not set. Add it in Railway Variables.")
 
